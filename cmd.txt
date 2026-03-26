@@ -1,0 +1,2 @@
+cargo new expr_wasm --lib
+wasm-pack build --target web
